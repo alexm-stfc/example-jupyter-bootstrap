@@ -1,0 +1,1 @@
+https://notebooks.jasmin.ac.uk/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Falexm-stfc%2Fexample-jupyter-bootstrap.git&urlpath=lab%2Ftree%2Fexample-jupyter-bootstrap.git%2Fnotebooks%2F00_setup.ipynb&branch=main
